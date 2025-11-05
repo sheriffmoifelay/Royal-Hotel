@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> ROYAL HOTEL </title>
+    <link rel="shortcut icon" href="Logo.png" type="image/x-icon">
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+        }
+
+        header{ 
+            text-align: center;
+            width: 100%;
+            height: 100px;
+            background-color: ghostwhite;
+        }
+
+        header img{
+            width: 150px;
+        }
+
+        nav{
+            width: 100%;
+            height: 50px;
+            background-color: darkblue;
+            text-align: center;
+        }
+
+        nav li{
+            display: inline-block;
+            margin: 6px;
+            margin-top: 10px;
+        }
+
+        nav a{
+            font-size: 25px;
+            font-family: Arial, Helvetica, sans-serif;
+            text-decoration: none;
+            color: white;
+            transition: 1s;
+        }
+
+        nav li a:hover{
+            color: lawngreen;
+        }
+
+        #front{
+            width: 100%;
+        }
+
+        #ceo{
+            text-align: center;
+            font-size: 50px;
+        }
+
+        .about-main{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .about-1 img{
+            width: 400px;
+        }
+
+        .about-2{
+            margin: 20px;
+        }
+
+        .about-2 h1{
+            font-size: 25px;
+            text-align: center;
+        }
+
+        .about-2 p{
+            font-size: 20px;
+        }
+
+        .room-main{
+            width: 100%;
+            background-color: rgb(248, 245, 245);
+        }
+
+        .room-main h1{
+            text-align: center;
+            font-size: 35px;
+        }
+
+        .room{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        
+        .sub-room{
+            width: 350px;
+            height: 250px;
+            margin: 10px;
+        }
+
+        .sub-room img{
+            width: 350px;
+            height: 220px;
+        }
+
+        .sub-room p{
+            text-align: center;
+            font-size: 25px;
+        }
+
+        #sponsor{
+            width: 100%;
+        }
+
+        .gallery-main{
+            width: 100%;
+            background-color: rgb(248, 245, 245);
+        }
+
+        .gallery{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        #gallery{
+            font-size: 40px;
+            text-align: center;
+        }
+
+        .sub-gallery{
+            width: 300px;
+            height: 250px;
+            margin: 10px;
+            text-align: center;
+        }
+
+        .sub-gallery img{
+            width: 300px;
+            height: 220px;
+        }
+
+        .sub-gallery label{
+            font-size: 20px;
+        }
+
+        #contact-us{
+            text-align: center;
+        }
+
+        .contact-main{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .sub-contact{
+            width: 200px;
+            margin: 20px;
+            text-align: center;
+        }
+
+        .sub-contact img{
+            width: 50px;
+            height: 50px;
+        }
+
+        .sub-contact label{
+            font-size: 25px;
+        }
+        
+        @media screen and (min-width: 320px) and (max-width: 780px){
+            nav a{
+                font-size: 15px;
+            }
+            
+            footer a{
+                font-size: 5px;   
+            }
+            
+            .sub-contact label{
+                font-size: 20px;
+            }
+        }
+
+        footer{
+            width: 100%;
+            height: 50px;
+            background-color: black;
+        }
+
+        footer li{
+            display: inline-block;
+            margin: 10px;
+            text-align: center;
+        }
+
+        footer a{
+            text-decoration: none;
+            font-family: Arial, Helvetica, sans-serif;
+            color: white;
+            font-size: 15px;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <img src="Logo.png" alt="">
+    </header>
+    <nav>
+        <ul>
+            <li> <a href="#about-us"> About Us </a></li>
+            <li> <a href="#new-rooms"> New Rooms </a></li>
+            <li> <a href="#gallery"> Gallery </a></li>
+            <li> <a href="#contact-us"> Contact Us </a></li>
+        </ul>
+    </nav>
+    <img src="Front Page.jpg" alt="" id="front">
+    <br><br>
+    <h1 id="ceo"> Meet The CEO </h1>
+    <br><br>
+    <div class="about-main">
+        <div class="about-1">
+            <img src="C.E.O.jpg" alt="">
+        </div>
+        <div class="about-2"> <br>
+            <h1 id="about-us"> ABOUT US </h1> <br>
+            <p>
+                <b> Royal Hotel Portland </b> was founded by <a href="" style="text-decoration: none;"> Mr. Henry Aidoo </a>
+                at Portland in the United States. <br><br>
+                The sole aim of the hotel is to serve clients and travellers around the world. <br><br> 
+                We are the best premier hotel in the <a href="" style="text-decoration: none;"> United State of America. </a> <br>
+                At Royal Hotel Portland, you meet varieties of people from different background around the <br>
+                 world hence America is best known for welcoming every humanity of origin meeting protocols <br>
+                  of accountabilities. <br>
+            </p>
+            <br>
+            <h1> OUR VISSION </h1> <br>
+            <p> To become the best most preferred and trusted hotel product supplier Nationwide, that focusses <br>
+                on client needs and our people's growth thru continues development, innovation, and efficient <br> 
+                service.
+            </p>
+            <br>
+            <h1> OUR MISSION </h1><br>
+            <p>
+                Our roadmap is to provide strong leadership, relentlessly delivering top of the line hotel <br>
+                products and high customer satisfaction. Our passion is the success of our clients.
+            </p>
+        </div> 
+    </div>
+    <br><br>
+    <div class="room-main">
+        <br>
+        <h1 id="new-rooms"> New Rooms</h1>
+        <div class="room">
+            <div class="sub-room">
+                <img src="room 1.jpg" alt="">
+                <p> Standard Room </p>
+            </div>
+            <div class="sub-room">
+                <img src="room 2.jpg" alt="">
+                <p> Superior Room </p>
+            </div>
+            <div class="sub-room">
+                <img src="room 3.jpg" alt="">
+                <p> VIP Room </p>
+            </div>
+        </div>
+    </div>
+    <br>
+    <div class="gallery-main"><br>
+        <h1 id="gallery"> Gallery </h1><br>
+        <div class="gallery">
+        <div class="sub-gallery">
+            <img src="gallery 1.jpg" alt="">
+            <label> Backyard View Room </label>
+        </div>
+        <div class="sub-gallery">
+            <img src="gallery 2.jpg" alt="">
+            <label> Single-Bed Room </label>
+        </div>
+        <div class="sub-gallery">
+            <img src="gallery 3.jpg" alt="">
+            <label> Double-Bed Room </label>
+        </div>
+        <div class="sub-gallery">
+            <img src="gallery 4.jpg" alt="">
+            <label> Single-Bed Room </label>
+        </div>
+        <div class="sub-gallery">
+            <img src="gallery 5.jpeg" alt="">
+            <label>Room With Conference </label>
+        </div>
+        <div class="sub-gallery">
+            <img src="gallery 6.jpg" alt="">
+            <label> Room With Darling </label>
+        </div>
+        <div class="sub-gallery">
+            <img src="gallery 7.jpg" alt="">
+            <label> Single-Bed Room</label>
+        </div>
+        <div class="sub-gallery">
+            <img src="gallery 8.png" alt="">
+            <label> Chamber </label>
+        </div>
+        <div class="sub-gallery">
+            <img src="gallery 9.jpg" alt="">
+            <label> Room With Pool </label>
+        </div>
+        <div class="sub-gallery">
+            <img src="gallery 10.jpg" alt="">
+            <label> Single-Bed Room </label>
+        </div>
+        <div class="sub-gallery">
+            <img src="gallery 11.jpg" alt="">
+            <label> Room With Pool </label>
+        </div>
+        <div class="sub-gallery">
+            <img src="gallery 12.jpeg" alt="">
+            <label> Single-Bed Room </label>
+        </div>
+    </div>
+    <img src="sponsors.png" alt="" id="sponsor"> 
+    <br>
+    <h1 id="contact-us"> Contact Us </h1>
+    <div class="contact-main"> <br>
+        <div class="sub-contact">
+            <img src="Call.jpg" alt=""> <br>
+            <label> +233 264 262 543 <br> +233 533 840 202 </label>
+        </div>
+
+        <div class="sub-contact">
+            <img src="Whatsapp.png" alt=""> <br>
+            <label> +233 264 262 543 <br> +233 533 840 202 </label>
+        </div>
+        <div class="sub-contact">
+            <img src="Email.png" alt=""> <br>
+            <label> sheriffmoifelay7@gmail.com </label>
+        </div>
+        <div class="sub-contact">
+            <img src="Map Location.png" alt=""> <br>
+            <label> Adabraka Market, <br> Central Accra - Ghana </label>
+        </div>
+    </div>
+    <br>
+
+    <footer>
+        <ul>
+            <li><a href=""> About </a></li>
+            <li><a href=""> Terms & Condition </a></li>
+            <li><a href=""> &copy 2025 Royal Hotel </a> </li>
+        </ul>
+    </footer>
+    
+    
+</body>
+</html>
